@@ -1,5 +1,3 @@
-# r-d1
-Creator Monetization 
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -564,14 +562,14 @@ Creator Monetization
         }
 
         .solar-flow-section {
-            background: white;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             padding: 80px 20px;
-            border-top: 3px solid #e9ecef;
+            border-top: 3px solid rgba(255, 255, 255, 0.2);
         }
 
         .solar-flow-header {
             text-align: center;
-            color: #333;
+            color: white;
             margin-bottom: 60px;
         }
 
@@ -594,24 +592,27 @@ Creator Monetization
         }
 
         .toggle-btn {
-            background: rgba(102, 126, 234, 0.1);
-            border: 2px solid #667eea;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.5);
             padding: 10px 20px;
             border-radius: 25px;
             cursor: pointer;
             transition: all 0.3s;
             font-size: 13px;
             font-weight: 600;
-            color: #667eea;
+            color: white;
+            backdrop-filter: blur(10px);
         }
 
         .toggle-btn.active {
-            background: #667eea;
-            color: white;
+            background: white;
+            color: #667eea;
+            border-color: white;
         }
 
         .toggle-btn:hover {
-            background: rgba(102, 126, 234, 0.2);
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
         }
 
         .footer {
@@ -1102,7 +1103,7 @@ Creator Monetization
             <div class="flow-section" style="display: block; min-height: 300vh;">
                 <div class="sticky-container">
                     <div style="text-align: center; margin-bottom: 40px;">
-                        <div class="stage-label" style="position: relative; top: 0; opacity: 1; margin-bottom: 20px;">ENTRY POINT OPTIONS</div>
+                        <div class="stage-label" style="position: relative; top: 0; opacity: 1; margin-bottom: 20px; background: white; color: #667eea;">ENTRY POINT OPTIONS</div>
                         <div class="solar-toggle-container">
                             <button class="toggle-btn active" onclick="showSolarSocial()">Socials</button>
                             <button class="toggle-btn" onclick="showSolarThankYou()">Thank You Page</button>
@@ -1118,23 +1119,89 @@ Creator Monetization
 
                                 <!-- Facebook Ad -->
                                 <div id="solar-social" class="phone-content" style="display: block; background: #f0f2f5;">
-                                    <div style="background: white; border-radius: 8px; margin: 10px; padding: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
-                                        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
-                                            <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #f5a623, #4CAF50); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 14px;">ST</div>
-                                            <div>
-                                                <div style="font-weight: 600; font-size: 14px;">SolarTech Solutions</div>
-                                                <div style="font-size: 11px; color: #65676b;">Sponsored · 🌍</div>
+                                    <!-- Facebook Header -->
+                                    <div style="background: white; padding: 8px 12px; border-bottom: 1px solid #e4e6ea; display: flex; align-items: center; justify-content: space-between;">
+                                        <div style="font-size: 24px; font-weight: 700; color: #1877f2;">facebook</div>
+                                        <div style="display: flex; gap: 12px;">
+                                            <div style="width: 36px; height: 36px; background: #e4e6ea; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px;">🔍</div>
+                                            <div style="width: 36px; height: 36px; background: #e4e6ea; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px;">💬</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Ad Post -->
+                                    <div style="background: white; border-radius: 0; margin-top: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.1);">
+                                        <div style="padding: 12px 16px;">
+                                            <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 12px;">
+                                                <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #f5a623, #4CAF50); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 14px;">ST</div>
+                                                <div style="flex: 1;">
+                                                    <div style="font-weight: 600; font-size: 15px; color: #050505;">SolarTech Solutions</div>
+                                                    <div style="font-size: 12px; color: #65676b; display: flex; align-items: center; gap: 4px;">
+                                                        <span>Sponsored</span>
+                                                        <span>•</span>
+                                                        <span>🌍</span>
+                                                    </div>
+                                                </div>
+                                                <div style="color: #65676b; font-size: 24px; cursor: pointer; line-height: 1;">⋯</div>
+                                            </div>
+                                            <p style="font-size: 14px; margin-bottom: 12px; line-height: 1.4; color: #050505;">Ready to lower your energy bills? 🌞 Discover how solar panels can save you thousands while helping the planet. Get a free quote today!</p>
+                                        </div>
+                                        
+                                        <!-- Solar Panel Image -->
+                                        <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e8ba3 100%); position: relative; overflow: hidden;">
+                                            <!-- Solar Panel Grid -->
+                                            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; padding: 15px; height: 100%;">
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                                <div style="background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%); border: 1px solid #5c6bc0; border-radius: 2px; box-shadow: inset 0 0 20px rgba(255,255,255,0.1);"></div>
+                                            </div>
+                                            
+                                            <!-- Sun/Light Effect -->
+                                            <div style="position: absolute; top: -30px; right: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%); border-radius: 50%;"></div>
+                                            
+                                            <!-- Play Button -->
+                                            <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60px; height: 60px; background: rgba(255,255,255,0.95); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.3);">
+                                                <div style="width: 0; height: 0; border-left: 18px solid #1877f2; border-top: 12px solid transparent; border-bottom: 12px solid transparent; margin-left: 4px;"></div>
+                                            </div>
+                                            
+                                            <!-- Website Label -->
+                                            <div style="position: absolute; bottom: 12px; left: 12px; background: rgba(0,0,0,0.7); backdrop-filter: blur(10px); padding: 8px 12px; border-radius: 8px; color: white; font-size: 11px; font-weight: 600;">
+                                                SOLARTECHSOLUTIONS.COM
                                             </div>
                                         </div>
-                                        <p style="font-size: 14px; margin-bottom: 12px; line-height: 1.4;">Ready to lower your energy bills? 🌞 Discover how solar panels can save you thousands while helping the planet. Get a free quote today!</p>
-                                        <div style="width: 100%; height: 200px; background: linear-gradient(135deg, #ffd93d 0%, #f5a623 100%); border-radius: 8px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 60px; position: relative;">
-                                            ☀️
-                                            <div style="margin-top: 10px; font-size: 18px; font-weight: 700; color: #333;">Start Saving Today</div>
+
+                                        <div style="padding: 12px 16px; background: #f7f8fa;">
+                                            <div style="font-size: 12px; color: #65676b; text-transform: uppercase; margin-bottom: 2px; letter-spacing: 0.5px;">SOLARTECHSOLUTIONS.COM</div>
+                                            <div style="font-size: 16px; font-weight: 600; color: #050505; margin-bottom: 8px; line-height: 1.3;">How Solar Panels Reduce Your Energy Costs</div>
+                                            <div style="font-size: 13px; color: #65676b; line-height: 1.4;">Save money and go green with residential solar installation.</div>
                                         </div>
-                                        <div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #e4e6ea;">
-                                            <div style="font-size: 12px; color: #65676b; text-transform: uppercase; margin-bottom: 4px;">SOLARTECHSOLUTIONS.COM</div>
-                                            <div style="font-size: 15px; font-weight: 600; color: #050505; margin-bottom: 8px;">How Solar Panels Reduce Your Energy Costs</div>
-                                            <button style="background: #1877f2; color: white; border: none; padding: 10px 16px; border-radius: 6px; font-weight: 600; font-size: 14px; width: 100%; cursor: pointer;">Learn More</button>
+
+                                        <!-- Facebook Engagement Bar -->
+                                        <div style="padding: 12px 16px; border-top: 1px solid #e4e6ea;">
+                                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 13px; color: #65676b;">
+                                                <div>👍❤️ 342</div>
+                                                <div>28 comments · 15 shares</div>
+                                            </div>
+                                            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; padding-top: 8px; border-top: 1px solid #e4e6ea;">
+                                                <button style="background: none; border: none; padding: 6px; color: #65676b; font-size: 13px; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                                    <span style="font-size: 18px;">👍</span> Like
+                                                </button>
+                                                <button style="background: none; border: none; padding: 6px; color: #65676b; font-size: 13px; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                                    <span style="font-size: 18px;">💬</span> Comment
+                                                </button>
+                                                <button style="background: none; border: none; padding: 6px; color: #65676b; font-size: 13px; font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+                                                    <span style="font-size: 18px;">↗️</span> Share
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <!-- Learn More Button -->
+                                        <div style="padding: 0 16px 12px;">
+                                            <button style="background: #1877f2; color: white; border: none; padding: 10px 16px; border-radius: 6px; font-weight: 600; font-size: 15px; width: 100%; cursor: pointer;">Learn More</button>
                                         </div>
                                     </div>
                                 </div>
