@@ -14,13 +14,19 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-attachment: fixed;
             overflow-x: hidden;
+            min-height: 100vh;
         }
 
         .container {
             max-width: 1400px;
             margin: 0 auto;
             padding: 0 20px;
+        }
+
+        .solar-flow-section .container {
+            background: transparent;
         }
 
         .header {
@@ -84,6 +90,10 @@
             display: block;
         }
 
+        .solar-flow-section .flow-section {
+            background: transparent;
+        }
+
         .sticky-container {
             position: sticky;
             top: 0;
@@ -91,6 +101,23 @@
             display: flex;
             align-items: center;
             justify-content: center;
+        }
+
+        .solar-flow-section .sticky-container {
+            background: transparent;
+        }
+
+        .phone-container-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 80px;
+            justify-content: center;
+        }
+
+        .phone-with-controls {
+            display: flex;
+            align-items: center;
+            gap: 40px;
         }
 
         .phone-container {
@@ -562,7 +589,7 @@
         }
 
         .solar-flow-section {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: transparent;
             padding: 80px 20px;
             border-top: 3px solid rgba(255, 255, 255, 0.2);
         }
@@ -580,28 +607,49 @@
 
         .solar-flow-header p {
             font-size: 18px;
-            opacity: 0.7;
+            opacity: 0.9;
+        }
+
+        .solar-entry-controls {
+            text-align: center;
+            margin-bottom: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .solar-entry-label {
+            background: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #667eea;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            white-space: nowrap;
         }
 
         .solar-toggle-container {
             display: flex;
             justify-content: center;
-            gap: 10px;
-            margin-bottom: 20px;
+            gap: 8px;
             flex-wrap: wrap;
         }
 
         .toggle-btn {
             background: rgba(255, 255, 255, 0.2);
             border: 2px solid rgba(255, 255, 255, 0.5);
-            padding: 10px 20px;
-            border-radius: 25px;
+            padding: 10px 16px;
+            border-radius: 20px;
             cursor: pointer;
             transition: all 0.3s;
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 600;
             color: white;
             backdrop-filter: blur(10px);
+            text-align: center;
         }
 
         .toggle-btn.active {
@@ -635,6 +683,12 @@
             .phone-container {
                 gap: 40px;
             }
+            .phone-container-wrapper {
+                gap: 40px;
+            }
+            .phone-with-controls {
+                gap: 20px;
+            }
             .phone {
                 width: 280px;
                 height: 570px;
@@ -645,6 +699,21 @@
             .phone-container {
                 flex-direction: column;
                 gap: 60px;
+            }
+            .phone-container-wrapper {
+                flex-direction: column;
+                gap: 60px;
+                align-items: center;
+            }
+            .phone-with-controls {
+                flex-direction: column;
+                gap: 30px;
+            }
+            .solar-toggle-container {
+                flex-direction: row !important;
+            }
+            .toggle-btn {
+                width: auto !important;
             }
             .arrow {
                 transform: rotate(90deg);
@@ -1096,24 +1165,25 @@
     <div class="solar-flow-section">
         <div class="container">
             <div class="solar-flow-header">
-                <h2>SolarFlow - Alternative User Journey</h2>
+                <h2>Solar Flow - User Journey</h2>
                 <p>Multiple entry points → Content with keyword block → SERP monetization</p>
             </div>
 
             <div class="flow-section" style="display: block; min-height: 300vh;">
                 <div class="sticky-container">
-                    <div style="text-align: center; margin-bottom: 40px;">
-                        <div class="stage-label" style="position: relative; top: 0; opacity: 1; margin-bottom: 20px; background: white; color: #667eea;">ENTRY POINT OPTIONS</div>
-                        <div class="solar-toggle-container">
-                            <button class="toggle-btn active" onclick="showSolarSocial()">Socials</button>
-                            <button class="toggle-btn" onclick="showSolarThankYou()">Thank You Page</button>
-                            <button class="toggle-btn" onclick="showSolarDisqualify()">Disqualifying Offer</button>
-                            <button class="toggle-btn" onclick="showSolarLinktree()">Linktree</button>
-                        </div>
-                    </div>
+                    <div class="phone-container-wrapper">
+                        <div class="phone-with-controls">
+                            <div class="solar-entry-controls" style="margin-right: 20px;">
+                                <div class="solar-entry-label">ENTRY POINT OPTIONS</div>
+                                <div class="solar-toggle-container" style="flex-direction: column; gap: 10px;">
+                                    <button class="toggle-btn active" onclick="showSolarSocial()" style="width: 100%;">Socials</button>
+                                    <button class="toggle-btn" onclick="showSolarThankYou()" style="width: 100%;">Thank You Page</button>
+                                    <button class="toggle-btn" onclick="showSolarDisqualify()" style="width: 100%;">Disqualifying Offer</button>
+                                    <button class="toggle-btn" onclick="showSolarLinktree()" style="width: 100%;">Linktree</button>
+                                </div>
+                            </div>
 
-                    <div class="phone-container">
-                        <div class="phone phone1-solar">
+                            <div class="phone phone1-solar">
                             <div class="phone-screen">
                                 <div class="phone-notch"></div>
 
